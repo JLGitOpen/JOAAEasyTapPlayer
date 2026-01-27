@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <fraction name="encouragement_font_size_card_height_ratio">40%</fraction>
+
+    <fraction name="play_icon_icon_size_ratio">80%</fraction>
+
+    <fraction name="stop_font_size_min_button_dimension_ratio">15%</fraction>
+    <fraction name="stop_icon_text_spacing_min_button_dimension_ratio">5%</fraction>
+    <fraction name="stop_icon_size_min_button_dimension_ratio">50%</fraction>
+
+    <fraction name="setup_encouragement_font_size_card_height_ratio">40%</fraction>
+
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="component_spacing">16dp</dimen>
+    <dimen name="component_rounded_corner_radius">16dp</dimen>
+    <dimen name="component_border_thickness">4dp</dimen>
+
+    <dimen name="right_stop_button_width">0dp</dimen>
+    <dimen name="bottom_stop_button_height">140dp</dimen>
+
+    <dimen name="card_internal_spacing">16dp</dimen>
+
+    <dimen name="home_track_card_height">128dp</dimen>
+    <dimen name="home_track_large_font_size">22sp</dimen>
+    <dimen name="home_track_medium_font_size">18sp</dimen>
+    <dimen name="home_track_small_font_size">16sp</dimen>
+    <dimen name="home_track_card_icon_size">48dp</dimen>
+
+    <dimen name="setup_track_card_height">196dp</dimen>
+    <dimen name="setup_track_large_font_size">@dimen/home_track_large_font_size</dimen>
+    <dimen name="setup_track_medium_font_size">@dimen/home_track_medium_font_size</dimen>
+    <dimen name="setup_track_small_font_size">@dimen/home_track_small_font_size</dimen>
+    <dimen name="setup_track_card_icon_size">40dp</dimen>
+
+    <dimen name="setup_encouragement_height">72dp</dimen>
+
+    <dimen name="dialog_padding">16dp</dimen>
+    <dimen name="dialog_internal_spacing">8dp</dimen>
+    <dimen name="dialog_text_button_padding">8dp</dimen>
+
+    <dimen name="edit_encouragement_dialog_height">160dp</dimen>
+    <dimen name="edit_track_dialog_height">352dp</dimen>
+
+</resources>

@@ -1,0 +1,31 @@
+<resources>
+
+    <string name="app_name">Player</string>
+
+    <string name="Artist">Artist</string>
+    <string name="Cancel">Cancel</string>
+    <string name="Delete">Delete</string>
+    <string name="Encouragement">Encouragement</string>
+    <string name="File_Name">File Name</string>
+    <string name="Save">Save</string>
+    <string name="Set_up">Set-up</string>
+    <string name="Stop">Stop</string>
+    <string name="STOP">STOP</string>
+    <string name="Title">Title</string>
+    <string name="Reset">Reset</string>
+    <string name="Update">Update</string>
+
+    <string name="content_screen_title_home">Easy Tap Player</string>
+    <string name="content_screen_title_setup">@string/Set_up</string>
+
+    <string name="content_description_add">Add</string>
+    <string name="content_description_edit">Edit</string>
+    <string name="content_description_file_name">@string/File_Name</string>
+    <string name="content_description_play">Play</string>
+    <string name="content_description_reset">@string/Reset</string>
+    <string name="content_description_done">Done</string>
+    <string name="content_description_back">Back</string>
+    <string name="content_description_setup">@string/Set_up</string>
+    <string name="content_description_stop">@string/Stop</string>
+
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <color name="content_background">@android:color/white</color>
+
+    <color name="encouragement_text">#ffff3333</color>
+
+    <color name="track_card_container_empty">#fff0faff</color>
+    <color name="track_card_container_available">#ffeff6ff</color>
+    <color name="track_card_container_highlighted">#ffd1fae5</color>
+
+    <color name="track_card_border_empty">#ffcccccc</color>
+    <color name="track_card_border_available">#ffd7e9fe</color>
+    <color name="track_card_border_highlighted">#ff10b981</color>
+
+    <color name="track_label">#ff333333</color>
+
+    <color name="track_play_icon_background">#ff11cc11</color>
+    <color name="track_play_icon_foreground">@android:color/white</color>
+
+    <color name="track_add_icon_foreground">#ffaaaaaa</color>
+
+    <color name="track_icon">#ff999999</color>
+
+    <color name="track_complete_icon_foreground">#ff0000ff</color>
+
+    <color name="track_progress_background">#ffa7f3d0</color>
+    <color name="track_progress_foreground">#ff059669</color>
+
+    <color name="stop_button_border">#ffff0000</color>
+    <color name="stop_button_background">#ffef4444</color>
+    <color name="stop_button_content_available">@android:color/white</color>
+    <color name="stop_button_content_stopped">@android:color/black</color>
+
+</resources>
