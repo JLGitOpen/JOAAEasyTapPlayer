@@ -78,7 +78,7 @@ object TrackJSONConvertor {
             put( JSON_KEY_TITLE, track.title )
             put( JSON_KEY_ARTIST, track.artist )
             put( JSON_KEY_FILE_NAME, track.fileName )
-            put( JSON_KEY_VOLUME_MULTIPLIER, track.volumeMultiplier.toDouble() )
+            put( JSON_KEY_VOLUME_MULTIPLIER, track.volumeFraction.toDouble() )
         }.toString()
 
 

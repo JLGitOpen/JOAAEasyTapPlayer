@@ -527,8 +527,8 @@ private fun OccupiedTrackCard(
                 ) {
 
                     Slider(
-                        value      = track.volumeMultiplier,
-                        valueRange = AppConstants.VOLUME_MULTIPLIER_RANGE,
+                        value      = track.volumeFraction,
+                        valueRange = AppConstants.VOLUME_FRACTION_RANGE,
                         enabled    = false,
                         modifier   = Modifier
                             .fillMaxWidth()
@@ -713,7 +713,7 @@ private fun EditTrackDialog(
     val titleTextFieldState              = rememberTextFieldState( initialText = track?.title ?: "" )
     val artistTextFieldState             = rememberTextFieldState( initialText = track?.artist ?: "" )
     val fileNameMutableState             = remember { mutableStateOf( value = track?.fileName ?: "" ) }
-    val volumeMultiplierSliderState      = rememberSliderState( value = track?.volumeMultiplier ?: Track.DEFAULT_VOLUME_MULTIPLIER, valueRange = AppConstants.VOLUME_MULTIPLIER_RANGE )
+    val volumeMultiplierSliderState      = rememberSliderState( value = track?.volumeFraction ?: AppConstants.UNITY_VOLUME_FRACTION, valueRange = AppConstants.VOLUME_FRACTION_RANGE )
 
     val fileNameMenuExpandedMutableState = remember { mutableStateOf( value = false ) }
     val saveEnabledMutableState          = remember { mutableStateOf( value = track.detailsAreComplete ) }
@@ -814,7 +814,7 @@ private fun EditTrackDialog(
                     )
 
                     IconButton(
-                        onClick = { volumeMultiplierSliderState.value = Track.DEFAULT_VOLUME_MULTIPLIER }
+                        onClick = { volumeMultiplierSliderState.value = AppConstants.UNITY_VOLUME_FRACTION }
                     ) {
 
                         Icon(
@@ -864,7 +864,7 @@ private fun EditTrackDialog(
                                     title            = titleTextFieldState.text.toString().trim(),
                                     artist           = artistTextFieldState.text.toString().trim(),
                                     fileName         = fileNameMutableState.value,
-                                    volumeMultiplier = volumeMultiplierSliderState.value
+                                    volumeFraction = volumeMultiplierSliderState.value
                                 )
                             )
                         }

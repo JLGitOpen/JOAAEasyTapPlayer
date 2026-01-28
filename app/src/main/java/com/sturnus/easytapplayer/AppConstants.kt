@@ -40,16 +40,18 @@ object AppConstants {
 
     ////////// Properties //////////
 
-    const val WEIGHT_SINGLE           = 1f
-    const val WEIGHT_DOUBLE           = 2f
+    const val WEIGHT_SINGLE         = 1f
+    const val WEIGHT_DOUBLE         = 2f
 
-    const val ASPECT_RATIO_SQUARE     = 1f
+    const val ASPECT_RATIO_SQUARE   = 1f
 
-    const val ZINDEX_ABOVE            = 1f
+    const val ZINDEX_ABOVE          = 1f
 
-    const val MAX_TRACK_COUNT         = 12
+    const val MAX_TRACK_COUNT       = 12
 
-    val       VOLUME_MULTIPLIER_RANGE = 0f .. 2f
+    const val UNITY_VOLUME_FRACTION = 1.0f
+
+    val       VOLUME_FRACTION_RANGE = 0f .. UNITY_VOLUME_FRACTION
 
 
     ////////// Constructor(s) //////////

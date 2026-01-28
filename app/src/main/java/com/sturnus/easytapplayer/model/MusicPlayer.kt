@@ -40,6 +40,7 @@ import android.os.Environment
 import android.os.Handler
 import android.os.Looper
 import android.util.Log
+import com.sturnus.easytapplayer.AppConstants
 
 import dagger.hilt.android.qualifiers.ApplicationContext
 
@@ -73,7 +74,6 @@ class MusicPlayer @Inject constructor( @param:ApplicationContext private val con
     ////////// Properties //////////
 
     private var mediaPlayer         : MediaPlayer? = null
-
 
     private val handler             : Handler  by lazy { Handler( Looper.myLooper()!! ) }
 
@@ -135,12 +135,11 @@ class MusicPlayer @Inject constructor( @param:ApplicationContext private val con
 
             mediaPlayer?.apply {
 
+                stop()
+
                 mediaPlayer  = null
                 currentTrack = null
-
-                stop()
             }
-
 
         } catch ( throwable: Throwable ) {
 
@@ -189,7 +188,7 @@ class MusicPlayer @Inject constructor( @param:ApplicationContext private val con
      * Starts playing a track.
      *
      *****************************************************/
-    private fun play( track: Track ) {
+    private fun play( track : Track ) {
 
         // Generate the path of the music file to play. It should be stored in the app's private music directory on the (emulated) sdcard.
         val musicFilePath = musicFileDirectoryPath + "/" + track.fileName
@@ -223,6 +222,16 @@ class MusicPlayer @Inject constructor( @param:ApplicationContext private val con
                 setDataSource( musicFilePath )
 
                 prepare()
+
+
+                // If the volume fraction is something other that 1.0, we need to set a new volume for the media player.
+                // Do this now, before playback is started.
+
+                if ( track.volumeFraction < AppConstants.UNITY_VOLUME_FRACTION ) {
+
+                    setVolume( track.volumeFraction, track.volumeFraction )
+                }
+
 
                 start()
 

@@ -23,6 +23,8 @@
 
 package com.sturnus.easytapplayer.model.data
 
+import com.sturnus.easytapplayer.AppConstants
+
 
 ///// Import(s) /////
 
@@ -36,10 +38,10 @@ package com.sturnus.easytapplayer.model.data
  *
  *****************************************************/
 class Track (
-    var title            : String,
-    var artist           : String,
-    var fileName         : String,
-    var volumeMultiplier : Float = DEFAULT_VOLUME_MULTIPLIER
+    var title          : String,
+    var artist         : String,
+    var fileName       : String,
+    var volumeFraction : Float = AppConstants.UNITY_VOLUME_FRACTION
 ) {
 
 
@@ -47,9 +49,7 @@ class Track (
 
     companion object {
 
-        const val LOG_TAG : String          = "Track"
-
-        const val DEFAULT_VOLUME_MULTIPLIER = 1f
+        const val LOG_TAG : String        = "Track"
 
 
         /*****************************************************
